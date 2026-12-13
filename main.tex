@@ -1,6 +1,7 @@
 %!TeX program = xelatex
 \documentclass{cls/GXUCourse}
-
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{xurl}
 
 %% ------------------ 封面信息 ------------------
 \cname{XXXX课程报告}
@@ -138,7 +139,7 @@ GXU校徽如\autoref{GXU}所示，注意这里使用了\verb|~\autoref{}|命令�
 例如：
 
 
-   \textit{ 此处引用了文献\cite{0Isaac}。此处引用了文献\cite{2016The}}
+   \textit{ 此处引用了文献\cite{b10-website-chinaxiv}。此处引用了文献\cite{b6-thesis-zh-ol}}
 
 
 引用过的文献会自动出现在参考文献中。
@@ -153,7 +154,7 @@ GXU校徽如\autoref{GXU}所示，注意这里使用了\verb|~\autoref{}|命令�
 
 
 %% ------------------ 参考文献 ------------------
-\bibliographystyle{unsrt}
+\bibliographystyle{bib/gbt7714-2025}
 \bibliography{bib/refs}
 
 \end{document}
